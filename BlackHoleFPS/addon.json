@@ -1,0 +1,7 @@
+{
+  "title": "BlackHoleFPS",
+  "description": "Performance settings, FPS counter, presets, rules and a benchmark for Garry's Mod. Open the settings with blackholefps_config or the button in the C menu. Open source.",
+  "type": "other",
+  "tags": ["tool"],
+  "ignore": []
+}
