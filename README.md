@@ -47,10 +47,6 @@ BlackHoleFPS is an open source addon. It is a client tool: it changes what your 
 
 Bug reports, ideas and pull requests are welcome. Open an issue first if you plan a big change.
 
-## License
-
-MIT. See the `LICENSE` file.
-
 ## Credits
 
 Created by RATOZO. Most of the code was written with Claude (AI, by Anthropic).
